@@ -1,1 +1,0 @@
-Welcome to the wp-bootstrap-carousel wiki!
