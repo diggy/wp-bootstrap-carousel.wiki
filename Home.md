@@ -24,7 +24,7 @@ The shortcode takes following parameters:
 * **post_status**: (string) The post status of the image attachments. Default: 'inherit'.
 * **post_type**: (string) The post type of the image attachments. Default: 'attachment'.
 * **post_mime_type**: (string) The mime type of the image attachments. Default: 'image'.
-* **exclude**: (array) An array of images to exclude from the slideshow. Behavior of this parameter is likely to change in the near future. Default: the ID of the current post's thumbnail.
+* **exclude**: (string) Comma separated list of numeric attachment IDs to exclude. Behavior of this parameter is likely to change in the near future. Default: the ID of the current post's thumbnail.
 * **order**: (string) The order of the attachments. Default: 'ASC'.
 * **orderby**: (string) How to order the attachments. Default: 'ID'.
 
