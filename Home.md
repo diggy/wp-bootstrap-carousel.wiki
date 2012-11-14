@@ -33,7 +33,7 @@ The shortcode takes following parameters:
 * **width**: (integer) The width of the container and the images. Default: $content_width if the variable is set, otherwise '100%'.
 * **image_size**: (string) The thumbnail size of the images in the carousel. Default: 'large'.
 * **rel**: (string) The rel attribute of attachment links. Default: empty.
-* **file**:  (bool) Whether to link to the actual attachment file, ot to the attachment page. Default: 1.
+* **file**:  (bool) Whether to link to the actual attachment file, or to the attachment page. Default: 1.
 * **comments**: 1 (bool) Whether to show comments link (if comments are open). Default: 1.
 * **slide**: (bool) Whether to start sliding automatically (currently not available). Default: 1
 
