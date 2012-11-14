@@ -6,7 +6,13 @@ Download: [http://wordpress.org/extend/plugins/wp-bootstrap-carousel/](http://wo
 
 Display post or page attachments as a Bootstrap Carousel with following shortcode:
 
-[carousel]
+In the post editor:
+
+`[carousel]`
+
+In a PHP file:
+
+`echo do_shortcode('[carousel]');`
 
 ## Shortcode Parameters
 
