@@ -30,8 +30,9 @@ The shortcode takes following parameters:
 
 ### Javascript Variables
 
-* **interval**: (integer) Rotation speed of the images in the slideshow. Default: 5000.
-* **pause**: (string) Default: 'hover'
+* **interval**: (integer) The amount of time to delay between automatically cycling an item. If 0 (zero), carousel will not automatically cycle. Default: 5000.
+* **pause**: (string) Pauses the cycling of the carousel on mouseenter and resumes the cycling of the carousel on mouseleave. Default: 'hover'
+* **wrap**: (bool) Whether the carousel should cycle continuously or have hard stops. Default: 1
 * **thickbox**: (bool) Whether to open images in a thickbox when clicked. Default: 1
 
 ### Display Variables
@@ -41,7 +42,7 @@ The shortcode takes following parameters:
 * **rel**: (string) The rel attribute of attachment links. Default: empty.
 * **file**:  (bool) Whether to link to the actual attachment file, or to the attachment page. Default: 1.
 * **comments**: 1 (bool) Whether to show comments link (if comments are open). Default: 1.
-* **slide**: (bool) Whether to start sliding automatically (currently not available). Default: 1
+* **slide**: (bool) Whether to use CSS3 transitions. Default: 1
 
 ### Example
 
