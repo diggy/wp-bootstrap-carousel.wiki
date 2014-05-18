@@ -37,7 +37,7 @@ The shortcode takes following parameters:
 
 ### Display Variables
 
-* **width**: (integer) The width of the container and the images. Default: `$content_width` if the variable is set, otherwise '100%'.
+* **width**: (integer) The width of the container and the images. Default: `$content_width` if the variable is set, otherwise 300.
 * **image_size**: (string) The thumbnail size of the images in the carousel. Default: 'large'.
 * **rel**: (string) The rel attribute of attachment links. Default: empty.
 * **file**:  (bool) Whether to link to the actual attachment file, or to the attachment page. Default: 1.
