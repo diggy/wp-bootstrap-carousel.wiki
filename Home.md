@@ -94,4 +94,5 @@ Using the DPS addon to display sets of unrelated image attachments, e.g.:
 
 ## Support
 
-[https://github.com/diggy/wp-bootstrap-carousel/issues](https://github.com/diggy/wp-bootstrap-carousel/issues)
+* support: [https://wordpress.org/support/plugin/wp-bootstrap-carousel](https://wordpress.org/support/plugin/wp-bootstrap-carousel)
+* bugs, feature requests: [https://github.com/diggy/wp-bootstrap-carousel/issues](https://github.com/diggy/wp-bootstrap-carousel/issues)
