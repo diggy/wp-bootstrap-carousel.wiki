@@ -59,12 +59,6 @@ The shortcode takes following parameters:
 * `wp_bootstrap_carousel_caption_text`
 * `wp_bootstrap_carousel_shortcode_atts`
 
-* `wp_bootstrap_carousel_dps_feed`
-* `wp_bootstrap_carousel_dps_the_excerpt`
-* `wp_bootstrap_carousel_dps_the_content`
-* `wp_bootstrap_carousel_dps_caption`
-* `wp_bootstrap_carousel_dps_title`
-
 ### Example
 
 `[carousel exclude="12,15,19" interval="2000" comments="0"]`
@@ -94,9 +88,11 @@ Using the DPS addon to display sets of unrelated image attachments, e.g.:
 
 ### Filter hooks
 
+* `wp_bootstrap_carousel_dps_feed`
 * `wp_bootstrap_carousel_dps_the_excerpt`
 * `wp_bootstrap_carousel_dps_the_content`
 * `wp_bootstrap_carousel_dps_caption`
+* `wp_bootstrap_carousel_dps_title`
 
 ## Support
 
