@@ -24,7 +24,7 @@ The shortcode takes following parameters:
 * **post_status**: (string) The post status of the image attachments. Default: 'inherit'.
 * **post_type**: (string) The post type of the image attachments. Default: 'attachment'.
 * **post_mime_type**: (string) The mime type of the image attachments. Default: 'image'.
-* **exclude**: (string) Comma separated list of numeric attachment IDs to exclude. Behavior of this parameter is likely to change in the near future. Default: the ID of the current post's thumbnail.
+* **exclude**: (string) Comma separated list of numeric attachment IDs to exclude. Default: the ID of the current post's thumbnail.
 * **order**: (string) The order of the attachments. Default: 'ASC'.
 * **orderby**: (string) How to order the attachments. Default: 'ID'.
 
@@ -38,13 +38,19 @@ The shortcode takes following parameters:
 
 ### Display Variables
 
-* **width**: (integer) Used to set the max-width of the container and the images. Default: `$content_width` if the variable is set, otherwise 100%.
+* **width**: (integer) Used to set the max-width of the container and the images. Default: 100%.
 * **image_size**: (string) The thumbnail size of the images in the carousel. Default: 'large'.
 * **rel**: (string) The rel attribute of attachment links. Default: empty.
 * **file**:  (bool) Whether to link to the actual attachment file, or to the attachment page. Default: 1.
-* **comments**: 1 (bool) Whether to show comments link (if comments are open). Default: 1.
+* **comments**: (bool) Whether to show comments link (if comments are open). Default: 0.
 * **slide**: (bool) Whether to use CSS3 transitions. Default: 1
 * **controls**: (bool) Whether to display the carousel controls. Default: 1
+
+### Action hooks
+
+* `wp_bootstrap_carousel_loaded`
+* `wp_bootstrap_carousel_init`
+* `wp_bootstrap_carousel_enqueue`
 
 ### Filter hooks
 
@@ -53,11 +59,11 @@ The shortcode takes following parameters:
 * `wp_bootstrap_carousel_caption_text`
 * `wp_bootstrap_carousel_shortcode_atts`
 
-### Action hooks
-
-* `wp_bootstrap_carousel_loaded`
-* `wp_bootstrap_carousel_init`
-* `wp_bootstrap_carousel_enqueue`
+* `wp_bootstrap_carousel_dps_feed`
+* `wp_bootstrap_carousel_dps_the_excerpt`
+* `wp_bootstrap_carousel_dps_the_content`
+* `wp_bootstrap_carousel_dps_caption`
+* `wp_bootstrap_carousel_dps_title`
 
 ### Example
 
