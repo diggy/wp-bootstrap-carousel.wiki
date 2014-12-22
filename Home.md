@@ -33,6 +33,7 @@ The shortcode takes following parameters:
 * **interval**: (integer) The amount of time to delay between automatically cycling an item. If 0 (zero), carousel will not automatically cycle. Default: 5000.
 * **pause**: (string) Pauses the cycling of the carousel on mouseenter and resumes the cycling of the carousel on mouseleave. Default: 'hover'
 * **wrap**: (bool) Whether the carousel should cycle continuously or have hard stops. Default: 1
+* ** keyboard**: (bool) Whether the carousel should react to keyboard events. Default: 1
 * **thickbox**: (bool) Whether to open images in a thickbox when clicked. Default: 1
 * **unwrap**: (bool) Whether to hyperlink the images in the carousel. Default: 0
 
