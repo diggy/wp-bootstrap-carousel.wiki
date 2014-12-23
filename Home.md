@@ -85,7 +85,10 @@ Using the DPS addon to display sets of unrelated image attachments, e.g.:
 * **bootstrap**: (bool) Whether to display the posts listing as a Bootstrap Carousel slideshow. Default: 0
 * **interval**: (integer) Rotation speed of the images in the slideshow. Default: 5000.
 * **pause**: (string) Default: 'hover'
+* **wrap**: (bool) Whether the carousel should cycle continuously or have hard stops. Default: 1
+* **keyboard**: (bool) Whether the carousel should react to keyboard events. Default: 1
 * **thickbox**: (bool) Whether to open images in a thickbox when clicked. Default: 0
+* **unwrap**: (bool) Whether to hyperlink the images in the carousel. Default: 0
 
 ### Filter hooks
 
