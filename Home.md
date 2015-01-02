@@ -62,7 +62,7 @@ The shortcode takes following parameters:
 
 ### Example
 
-`[carousel exclude="12,15,19" interval="2000" comments="0"]`
+`[carousel exclude="12,15,19" interval="2000"]`
 
 ## Displaying Posts
 
