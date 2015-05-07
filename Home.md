@@ -98,6 +98,12 @@ Using the DPS addon to display sets of unrelated image attachments, e.g.:
 * `wp_bootstrap_carousel_dps_caption`
 * `wp_bootstrap_carousel_dps_title`
 
+## Tips & Tricks
+
+* [Include a post's attached images AND the featured image](https://wordpress.org/support/topic/featured-image-204)
+* [Add button(s) to carousel captions](https://wordpress.org/support/topic/caption-with-additional-button)
+* [Display WooCommerce product gallery as carousel](https://wordpress.org/support/topic/woocommerce-product-gallery-2)
+
 ## Support
 
 * support: [https://wordpress.org/support/plugin/wp-bootstrap-carousel](https://wordpress.org/support/plugin/wp-bootstrap-carousel)
